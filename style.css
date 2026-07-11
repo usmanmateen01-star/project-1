@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+svg{
+    height: 33px;
+    position: relative;
+    z-index: 1;
+}
+.main{
+    background-image: url(assets/image/bg.png);
+      background-position: center center;
+         background-repeat: no-repeat;
+         background-size: 1500px, 100vw;
+    height: 80vh;
+   position: relative;
+
+
+}
+
+.main .box{
+   
+    height: 80vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    opacity: 0.74;
+}
+nav{
+    
+      max-width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    height: 62px;
+    
+  
+  
+}
+ 
+
+nav button{
+    position: relative;
+    z-index: 10;
+}
+
+.hero{
+    font-family: Oswald, sans-serif;
+    height:calc( 100% - 106px);
+color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex; 
+    flex-direction: column;
+    position: relative;   
+    gap: 23px;
+    padding: 23px;
+    text-align: center;
+}
+.hero> :first-child{
+    font-weight: 900;
+    font-size: 56px;
+    text-align:center;
+  
+}
+.hero> :nth-child(2){
+    font-weight: 500px;
+    font-size: 20px;
+    text-align:center;
+    
+}
+.hero> :nth-child(3){
+    font-weight: 400;
+    font-size: 16px;
+    text-align:center;
+}
+.saparation{
+    height: 5px;
+    background-color: rgb(58, 58, 58);
+}
+.btn{
+    padding: 4px 8px;;
+   
+     font-size: 12px;
+    background-color: white;
+    color: white;
+    border-radius: 6px;
+    border: 1px solid white;
+   background-color: rgba(248, 240, 240, 0);
+   cursor: pointer;
+
+}
+
+.btn-red{
+    background-color: red;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 8px 18px;
+    color: white;
+    position: relative;
+   
+}
+.btn-sn {
+     padding: 5px 10px;
+     border-radius: 6px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+}
+
+.main input{
+    font-size: 15px;
+    border-radius: 5px;
+       padding: 9px 88px 13px 11px;
+       font-weight: 500;
+        background-color: rgba(23, 23, 23, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: white;
+}
+.heros-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+     flex-wrap: wrap;
+
+}
+
+
+.first{
+    display: flex;
+    color: white;
+    max-width: 80vw;
+    margin: auto;  
+   justify-content: center;
+    align-items: center;
+}
+
+.secImg{
+position: relative;
+}
+
+.secImg Img{
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+
+}
+.secImg video{
+    position: absolute;
+        width: 30vw;
+    top: 35px;
+    right: 0px;
+}
+.first >div {
+    display: flex;
+    flex-direction: column;
+}
+.first >div :first-child{
+    padding-top: 7px;
+    font-size: 38px;
+    font-weight: bolder;
+     font-family: Oswald, sans-serif;
+}
+
+.first > div :nth-child(2) {
+    font-size: 25px;  
+}
+.faq{
+    color: white;
+    padding: 13px;
+    text-align: center;
+  
+}
+.faqbox{
+    color: white;
+    display: flex;
+    background-color: rgb(45 45 45);
+    padding: 14px;
+    width: 70vw;
+    margin: auto;
+    margin-top: 23px;
+    justify-content: space-between;
+    cursor: pointer;
+      transition: all 1s ease-out; 
+}
+.faqbox:hover{
+    background-color: rgb(90, 89, 89);
+}
+
+.faqbox svg {
+    filter: invert(1);
+
+}
+footer{
+    max-width: 60vw;
+    margin: auto;
+    color: white;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
+    
+        padding: 25px 0;
+        
+   
+}
+.questions{
+    color: white;
+    margin: 12px ;
+    padding: 10px;
+ 
+}
+
+
+    .footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    
+}
+
+    .footer-item{
+        align-items: center;
+    }
+ 
+
+
+@media screen and (max-width: 700px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
